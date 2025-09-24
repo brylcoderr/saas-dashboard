@@ -8,7 +8,6 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Analytics Pro Dashboard",
   description: "Real-time SaaS analytics dashboard",
-    generator: 'v0.dev'
 }
 
 export default function RootLayout({
